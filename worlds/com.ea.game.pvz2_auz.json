@@ -1,12 +1,14 @@
 {
  "_fingerprint": {
-  "source": "https://github.com/PvZ2OBBHost/PvZ2AltverZOBB/releases/download/v1.8.4a/main.675.com.ea.game.pvz2_auz.obb",
-  "size": 1179037696,
-  "tag": "v1.8.4a"
+  "source": "https://github.com/PvZ2OBBHost/PvZ2AltverZOBB/releases/download/v1.8.4b/main.675.com.ea.game.pvz2_auz.obb",
+  "size": 1179045888,
+  "tag": "v1.8.4b"
  },
  "_quest": {
   "world": {
-   "beta_end": "BETA_END"
+   "beta_end": "BETA_END",
+   "modern10": "FINISH_MODERN",
+   "modern20": "FINISH_MODERNX"
   },
   "quest": {}
  },
@@ -2304,181 +2306,10 @@
     ]
    ]
   },
-  "11": {
-   "name": "modern",
-   "code": "modern",
-   "order": 13,
-   "counted": true,
-   "total": 31,
-   "nodes": [
-    [
-     2,
-     "modern_1",
-     "normal"
-    ],
-    [
-     4,
-     "modern_2",
-     "normal"
-    ],
-    [
-     5,
-     "modern_3",
-     "normal"
-    ],
-    [
-     7,
-     "modern_4",
-     "normal"
-    ],
-    [
-     8,
-     "modern_5",
-     "minigame"
-    ],
-    [
-     10,
-     "modern_6",
-     "normal"
-    ],
-    [
-     12,
-     "modern_7",
-     "normal"
-    ],
-    [
-     13,
-     "modern_8",
-     "normal"
-    ],
-    [
-     15,
-     "modern_9",
-     "normal"
-    ],
-    [
-     16,
-     "modern_10",
-     "boss"
-    ],
-    [
-     17,
-     "modern_x",
-     "miniboss"
-    ],
-    [
-     18,
-     "modern_lal1",
-     "normal"
-    ],
-    [
-     19,
-     "modern_lal2",
-     "minigame"
-    ],
-    [
-     20,
-     "modern_lal3",
-     "miniboss"
-    ],
-    [
-     22,
-     "modern_sos1",
-     "normal"
-    ],
-    [
-     23,
-     "modern_sos2",
-     "minigame"
-    ],
-    [
-     24,
-     "modern_sos3",
-     "miniboss"
-    ],
-    [
-     26,
-     "modern_mg1",
-     "normal"
-    ],
-    [
-     27,
-     "modern_mg2",
-     "minigame"
-    ],
-    [
-     28,
-     "modern_mg3",
-     "miniboss"
-    ],
-    [
-     29,
-     "modern_ls1",
-     "normal"
-    ],
-    [
-     30,
-     "modern_ls2",
-     "minigame"
-    ],
-    [
-     31,
-     "modern_ls3",
-     "miniboss"
-    ],
-    [
-     32,
-     "modern_c1",
-     "normal"
-    ],
-    [
-     33,
-     "modern_c2",
-     "normal"
-    ],
-    [
-     34,
-     "modern_c3",
-     "normal"
-    ],
-    [
-     35,
-     "modern_c4",
-     "normal"
-    ],
-    [
-     37,
-     "modern_c5",
-     "normal"
-    ],
-    [
-     38,
-     "modern_c6",
-     "normal"
-    ],
-    [
-     39,
-     "modern_c7",
-     "normal"
-    ],
-    [
-     40,
-     "modern_c8",
-     "normal"
-    ]
-   ],
-   "excluded": [
-    [
-     9,
-     "modern_level_dangerroom",
-     "normal"
-    ]
-   ]
-  },
   "13": {
    "name": "vault",
    "code": "vault",
-   "order": 14,
+   "order": 13,
    "counted": true,
    "total": 71,
    "nodes": [
@@ -2843,7 +2674,7 @@
   "12": {
    "name": "twister",
    "code": "twister",
-   "order": 15,
+   "order": 14,
    "counted": true,
    "total": 32,
    "nodes": [
